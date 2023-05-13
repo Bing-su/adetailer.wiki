@@ -129,7 +129,7 @@ Since I use [pydantic](https://github.com/pydantic/pydantic), the type doesn't m
           "ad_use_inpaint_width_height": "0",
           "ad_inpaint_width": "512",
           "ad_inpaint_height": "512",
-          "ad_use_steps": "on",
+          "ad_use_steps": "trUE",
           "ad_steps": "28",
           "ad_use_cfg_scale": "off",
           "ad_cfg_scale": "7.0",
