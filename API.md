@@ -48,9 +48,6 @@ The first `true` (ad_enable) is not required. In this case, ad_enable will be `t
     "After Detailer": {
       "args": [
         {
-          "ad_model": "person_yolov8s-seg.pt"
-        },
-        {
           "ad_model": "face_yolov8n.pt"
         }
       ]
