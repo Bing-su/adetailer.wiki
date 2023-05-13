@@ -134,7 +134,7 @@ Since I use [pydantic](https://github.com/pydantic/pydantic), the type doesn't m
           "ad_use_cfg_scale": "off",
           "ad_cfg_scale": "7.0",
           "ad_controlnet_model": "None",
-          "ad_controlnet_weight": "1.0",
+          "ad_controlnet_weight": "1.0"
         }
       ]
     }
