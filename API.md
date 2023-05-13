@@ -36,7 +36,7 @@
 }
 ```
 
-the first `true` (ad_enable) is doesn't need. In this case, ad_enable will be `true`.
+The first `true` (ad_enable) is not required. In this case, ad_enable will be `true`.
 
 ## Minimum
 
