@@ -28,7 +28,7 @@
           "ad_use_cfg_scale": false,
           "ad_cfg_scale": 7.0,
           "ad_controlnet_model": "None",
-          "ad_controlnet_weight": 1.0,
+          "ad_controlnet_weight": 1.0
         }
       ]
     }
