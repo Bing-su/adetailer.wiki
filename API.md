@@ -58,6 +58,8 @@ The first `true` (ad_enable) is not required. In this case, ad_enable will be `t
 
 All omitted arguments will have default values. Note that the default value for `ad_model` is `"None"`.
 
+Default means adetailer's default, not user's default.
+
 ## 3 or more models
 
 ```json
