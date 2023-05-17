@@ -28,7 +28,7 @@ Scripts names to apply to ADetailer. You should write the name of the python fil
 
 ### Sort bounding boxes by
 
-Sort the bounding boxes. Only makes sense when used in conjunction with the `[SEP]` and `[SKIP]` features.
+Sort the bounding boxes. Only makes sense when used in conjunction with the `[SEP]` features.
 
 - `None`: None
 - `Position (left to right)`: Sort by the left x-coordinate of the bounding box
