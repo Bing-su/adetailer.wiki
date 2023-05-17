@@ -45,3 +45,7 @@ masterpiece, 1girl, blue hair, blue eyes
 masterpiece, 1girl, blue hair, blue eyes
 masterpiece, 1girl, blue hair, blue eyes
 ```
+
+### `[SKIP]`
+
+If the prompt for any part is `[SKIP]`, that part is skipped without inpainting. (Precisely, if it matches the regex `^\s*\[SKIP\]\s*$`).
