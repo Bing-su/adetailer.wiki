@@ -13,9 +13,12 @@
           "ad_prompt": "",
           "ad_negative_prompt": "",
           "ad_conf": 30,
+          "ad_mask_min_ratio": 0.0,
+          "ad_mask_max_ratio": 1.0,
           "ad_dilate_erode": 32,
           "ad_x_offset": 0,
           "ad_y_offset": 0,
+          "ad_mask_merge_invert": "None",
           "ad_mask_blur": 4,
           "ad_denoising_strength": 0.4,
           "ad_inpaint_full_res": true,
@@ -27,6 +30,7 @@
           "ad_steps": 28,
           "ad_use_cfg_scale": false,
           "ad_cfg_scale": 7.0,
+          "ad_restore_face": false,
           "ad_controlnet_model": "None",
           "ad_controlnet_weight": 1.0
         }
