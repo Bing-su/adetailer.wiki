@@ -5,14 +5,14 @@
   "prompt": "masterpiece, 1girl, <lora:march7th:1>",
   "sampler_name": "Euler",
   "alwayson_scripts": {
-    "After Detailer": {
+    "ADetailer": {
       "args": [
         true,
         {
           "ad_model": "face_yolov8n.pt",
           "ad_prompt": "",
           "ad_negative_prompt": "",
-          "ad_conf": 30,
+          "ad_confidence": 30,
           "ad_mask_min_ratio": 0.0,
           "ad_mask_max_ratio": 1.0,
           "ad_dilate_erode": 32,
@@ -21,8 +21,8 @@
           "ad_mask_merge_invert": "None",
           "ad_mask_blur": 4,
           "ad_denoising_strength": 0.4,
-          "ad_inpaint_full_res": true,
-          "ad_inpaint_full_res_padding": 0,
+          "ad_inpaint_only_masked": true,
+          "ad_inpaint_only_masked_padding": 0,
           "ad_use_inpaint_width_height": false,
           "ad_inpaint_width": 512,
           "ad_inpaint_height": 512,
@@ -49,7 +49,7 @@ The first `true` (ad_enable) is not required. In this case, ad_enable will be `t
   "prompt": "masterpiece, 1girl, <lora:march7th:1>",
   "sampler_name": "Euler",
   "alwayson_scripts": {
-    "After Detailer": {
+    "ADetailer": {
       "args": [
         {
           "ad_model": "face_yolov8n.pt"
@@ -71,7 +71,7 @@ Default means adetailer's default, not user's default.
   "prompt": "masterpiece, 1girl, <lora:march7th:1>",
   "sampler_name": "Euler",
   "alwayson_scripts": {
-    "After Detailer": {
+    "ADetailer": {
       "args": [
         {
           "ad_model": "person_yolov8s-seg.pt"
