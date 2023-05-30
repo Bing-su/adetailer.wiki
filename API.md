@@ -12,7 +12,7 @@
           "ad_model": "face_yolov8n.pt",
           "ad_prompt": "",
           "ad_negative_prompt": "",
-          "ad_confidence": 30,
+          "ad_confidence": 0.3,
           "ad_mask_min_ratio": 0.0,
           "ad_mask_max_ratio": 1.0,
           "ad_dilate_erode": 32,
