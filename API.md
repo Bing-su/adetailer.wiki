@@ -32,7 +32,9 @@
           "ad_cfg_scale": 7.0,
           "ad_restore_face": false,
           "ad_controlnet_model": "None",
-          "ad_controlnet_weight": 1.0
+          "ad_controlnet_weight": 1.0,
+          "ad_controlnet_guidance_start": 0.0,
+          "ad_controlnet_guidance_end": 1.0
         }
       ]
     }
