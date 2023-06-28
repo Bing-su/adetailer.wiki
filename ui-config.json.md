@@ -220,7 +220,7 @@
 ```
 
 ```json
-"customscript/!adetailer.py/img2img/Enable ADetailer/visible": true,
+    "customscript/!adetailer.py/img2img/Enable ADetailer/visible": true,
     "customscript/!adetailer.py/img2img/Enable ADetailer/value": false,
     "img2img/ADetailer model/visible": true,
     "img2img/ADetailer model/value": "face_yolov8n.pt",
