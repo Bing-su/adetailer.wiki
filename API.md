@@ -30,8 +30,13 @@
           "ad_steps": 28,
           "ad_use_cfg_scale": false,
           "ad_cfg_scale": 7.0,
+          "ad_use_sampler": False
+          "ad_sampler": "DPM++ 2M Karras"
+          "ad_use_noise_multiplier": False
+          "ad_noise_multiplier": 1.0
           "ad_restore_face": false,
           "ad_controlnet_model": "None",
+          "ad_controlnet_module": null,
           "ad_controlnet_weight": 1.0,
           "ad_controlnet_guidance_start": 0.0,
           "ad_controlnet_guidance_end": 1.0
