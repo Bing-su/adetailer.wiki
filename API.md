@@ -13,6 +13,7 @@
           "ad_prompt": "",
           "ad_negative_prompt": "",
           "ad_confidence": 0.3,
+          "ad_mask_k_largest": 0,
           "ad_mask_min_ratio": 0.0,
           "ad_mask_max_ratio": 1.0,
           "ad_dilate_erode": 32,
@@ -30,10 +31,12 @@
           "ad_steps": 28,
           "ad_use_cfg_scale": false,
           "ad_cfg_scale": 7.0,
-          "ad_use_sampler": false
-          "ad_sampler": "DPM++ 2M Karras"
-          "ad_use_noise_multiplier": false
-          "ad_noise_multiplier": 1.0
+          "ad_use_sampler": false,
+          "ad_sampler": "DPM++ 2M Karras",
+          "ad_use_noise_multiplier": false,
+          "ad_noise_multiplier": 1.0,
+          "ad_use_clip_skip": false,
+          "ad_clip_skip": 1,
           "ad_restore_face": false,
           "ad_controlnet_model": "None",
           "ad_controlnet_module": null,
