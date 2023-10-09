@@ -8,6 +8,7 @@
     "ADetailer": {
       "args": [
         true,
+        false,
         {
           "ad_model": "face_yolov8n.pt",
           "ad_prompt": "",
@@ -51,6 +52,8 @@
 ```
 
 The first `true` (ad_enable) is not required. In this case, ad_enable will be `true`.
+
+The second `false` is skip_img2img, which is used with img2img and can be omitted in the API call.
 
 ## Minimum
 
