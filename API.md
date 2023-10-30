@@ -40,7 +40,7 @@
           "ad_clip_skip": 1,
           "ad_restore_face": false,
           "ad_controlnet_model": "None",
-          "ad_controlnet_module": null,
+          "ad_controlnet_module": "None",
           "ad_controlnet_weight": 1.0,
           "ad_controlnet_guidance_start": 0.0,
           "ad_controlnet_guidance_end": 1.0
