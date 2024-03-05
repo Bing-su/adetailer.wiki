@@ -11,6 +11,7 @@
         false,
         {
           "ad_model": "face_yolov8n.pt",
+          "ad_model_classes": "",
           "ad_prompt": "",
           "ad_negative_prompt": "",
           "ad_confidence": 0.3,
