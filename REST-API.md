@@ -56,9 +56,13 @@
 }
 ```
 
-The first `true` (ad_enable) is not required. In this case, ad_enable will be `true`.
+The first `true` is `ad_enable`.
 
-The second `false` is skip_img2img, which is used with img2img and can be omitted in the API call.
+The second `false` is `skip_img2img`, which is used with img2img and can be omitted in the API call.
+
+The two arguments can be ignored, in which case the defaults will be used (true, false respectively)
+
+However, ignoring these two arguments can lead to unpredictable behavior, so please include them whenever possible.
 
 ## Minimum
 
