@@ -12,6 +12,7 @@
         {
           "ad_model": "face_yolov8n.pt",
           "ad_model_classes": "",
+          "ad_tap_enable": true,
           "ad_prompt": "",
           "ad_negative_prompt": "",
           "ad_confidence": 0.3,
