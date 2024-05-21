@@ -10,7 +10,7 @@ set `HF_HUB_OFFLINE=1`, It will only use local cache files.
 
 ## HF_ENDPOINT
 
-set `HF_ENDPOINT=(some url)`, Network to that endpoint.
+set `HF_ENDPOINT=some url`, Network to that endpoint.
 
 (Not in the official documentation)
 
